@@ -1,0 +1,67 @@
+name: test_1
+description: "A new Flutter project."
+publish_to: "none"
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.7.0-323.0.dev
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  waveform_recorder: ^1.8.0
+  gap: ^3.0.1
+
+  # Supabase
+  supabase_flutter: ^2.8.1
+
+  # Calls
+  flutter_webrtc: ^1.3.1
+  permission_handler: ^11.3.0
+
+  # UI & Utilities
+  cupertino_icons: ^1.0.6
+  intl: ^0.19.0
+  image_picker: ^1.2.1
+  cached_network_image: ^3.3.1
+  file_picker: ^8.1.7
+  uuid: ^4.5.3
+  flutter_spinkit: ^5.2.0
+  google_fonts: ^6.1.0
+  emoji_picker_flutter: ^4.4.0
+  timeago: ^3.6.1
+  flutter_local_notifications: ^21.0.0
+  provider: ^6.1.5+1
+  shared_preferences: ^2.5.4
+  url_launcher: ^6.3.1
+  photo_view: ^0.15.0
+  video_player: ^2.9.2
+  scrollable_positioned_list: ^0.3.8
+  # ✅ No dynamic icon plugin needed — using native MethodChannel instead
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+  flutter_launcher_icons: ^0.14.4
+
+flutter_launcher_icons:
+  android: "launcher_icon"
+  ios: true
+  image_path: "assets/images/icon_1.png"
+  web:
+    generate: true
+    image_path: "assets/images/icon_1.png"
+  windows:
+    generate: true
+    image_path: "assets/images/icon_1.png"
+  macos:
+    generate: true
+    image_path: "assets/images/icon_1.png"
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/
